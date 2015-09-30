@@ -4,3 +4,9 @@ Similarly to the C category in SV-Comp, a verification task consists of a binary
 ## Properties
 
 ### Reachability
+| Formula | Definition |
+| ------- | ---------- |
+| G ! call(__VERIFIER_error()) | The named function '__VERIFIER_error()' is not called in any finite execution of the pgoram |
+| G ! reach(0) | The control flow does not reach the address 0 at in any finite execution |
+
+*Relocatble vs. non-relocatble?*
