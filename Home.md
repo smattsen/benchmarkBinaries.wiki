@@ -54,3 +54,5 @@ The definition 'LTL(f)' specifies that formula 'f' holds at every initial state 
 | `F end` | Every path finally reaches the end of the program. The proposition `end` is true at the end of every finite program execution. A counterexample for this property is an infinite program execution. |
 
 *Specify counterexample to be loop?*
+
+*How to specify used features (SSE, MMX, AVX, FPU)*
